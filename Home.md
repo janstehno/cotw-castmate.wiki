@@ -1,2 +1,2 @@
 ### Other
-[Patch notes](/janstehno/cotw-companion/wiki/Patch-notes)<br>
+[Patch notes](/janstehno/cotw-castmate/wiki/Patch-notes)<br>
