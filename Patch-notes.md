@@ -7,7 +7,7 @@
 - updated home screen
 
 ### 1.0.1
-- fixed fish detailed information not loading
+- added tackle effectiveness functionality
 
 ### 1.0.0
 - added information about fish
