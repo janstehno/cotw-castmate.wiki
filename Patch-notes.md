@@ -1,5 +1,10 @@
 # Patch notes
 
+### 1.0.4
+- added new 4 fish species
+- added ground baits
+- updated tackle effectiveness
+
 ### 1.0.3
 - added imperial units for weights
 
