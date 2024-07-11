@@ -1,5 +1,9 @@
 # Patch notes
 
+### 1.0.5
+- updated fish data
+- added Spanish localization
+
 ### 1.0.4
 - added new 4 fish species
 - added ground baits
