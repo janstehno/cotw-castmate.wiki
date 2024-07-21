@@ -1,7 +1,7 @@
 # Patch notes
 
 ### 1.0.6
-- updated fish data
+- added new 3 legendary fish
 - added French localization
 
 ### 1.0.5
