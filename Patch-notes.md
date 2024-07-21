@@ -1,5 +1,9 @@
 # Patch notes
 
+### 1.0.6
+- updated fish data
+- added French localization
+
 ### 1.0.5
 - updated fish data
 - added Spanish localization
