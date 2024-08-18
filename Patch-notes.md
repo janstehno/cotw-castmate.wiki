@@ -1,5 +1,12 @@
 # Patch notes
 
+### 1.0.7
+- added interactive maps
+- added map for Golden Ridge Reserve
+- added map for Trollsporet Nature Reserve
+- added map for Aguas Claras Municipio
+- added map for Izilo Zasendulo
+
 ### 1.0.6
 - added new 3 legendary fish
 - added French localization
