@@ -1,5 +1,9 @@
 # Patch notes
 
+### 1.0.8
+- adjusted fish information, split by reserve now
+- added tackle trophy range functionality
+
 ### 1.0.7
 - added interactive maps
 - added map for Golden Ridge Reserve
