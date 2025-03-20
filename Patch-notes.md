@@ -1,5 +1,12 @@
 # Patch notes
 
+### 1.0.10
+- added Kamuibetsu information
+- added German localization
+
+### 1.0.9
+- updated Golden Ridge Reserve fish
+
 ### 1.0.8
 - adjusted fish information, split by reserve now
 - added tackle trophy range functionality
